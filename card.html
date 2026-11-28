@@ -1,1 +1,53 @@
-cards.js
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Card | Little Tex Collection</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header><div class="wrap">
+  <a class="site" href="index.html">Little Tex Collection</a>
+  <nav><a href="index.html">Home</a><a href="gallery.html">Gallery</a><a href="about.html">About</a></nav>
+</div></header>
+
+<main id="content"></main>
+
+<footer>© Little Tex Collection</footer>
+
+<script src="cards.js"></script>
+<script>
+  const id = new URLSearchParams(location.search).get("id");
+  const card = cards.find(c => String(c.id) === id);
+  const content = document.getElementById("content");
+
+  if (!card) {
+    content.innerHTML = `<p>Card not found. <a href="gallery.html">Back to the gallery</a></p>`;
+  } else {
+    document.title = cardTitle(card) + " | Little Tex Collection";
+    content.innerHTML = `
+      <p><a href="gallery.html">&larr; Back to the gallery</a></p>
+      <h1>${cardTitle(card)}</h1>
+      <div class="detail">
+        <div>
+          <img src="${card.front}" alt="${cardTitle(card)} front">
+          <p style="text-align:center">Front</p>
+        </div>
+        <div>
+          <img src="${card.back}" alt="${cardTitle(card)} back">
+          <p style="text-align:center">Back</p>
+        </div>
+      </div>
+      <dl class="facts">
+        ${card.player ? `<dt>Player</dt><dd>${card.player}</dd>` : ""}
+        <dt>Sport</dt><dd>${card.sport[0].toUpperCase() + card.sport.slice(1)}</dd>
+        <dt>Year and set</dt><dd>${card.year} ${card.set}</dd>
+        <dt>Card number</dt><dd>#${card.number}${card.variant ? " (" + card.variant + ")" : ""}</dd>
+        <dt>Grade</dt><dd>${card.grade}</dd>
+        ${card.notes ? `<dt>Notes</dt><dd>${card.notes}</dd>` : ""}
+      </dl>`;
+  }
+</script>
+</body>
+</html>
