@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1276 1268" width="400" height="400">
+  <defs>
+    <path id="topArc" d="M136,635 A500,500 0 0,1 1136,635"/>
+    <path id="bottomArc" d="M91,635 A545,545 0 0,0 1181,635"/>
+  </defs>
+  <rect width="1276" height="1268" fill="#000000"/>
+
+  <!-- Rings -->
+  <circle cx="636" cy="635" r="600" fill="#111111" stroke="#c9c9c9" stroke-width="12"/>
+  <circle cx="636" cy="635" r="420" fill="none" stroke="#3a3a3a" stroke-width="4"/>
+
+  <!-- Ring text -->
+  <text font-family="Arial, sans-serif" font-size="62" font-weight="bold" letter-spacing="14" fill="#f2f2f2">
+    <textPath href="#topArc" startOffset="50%" text-anchor="middle">LITTLE TEX COLLECTION</textPath>
+  </text>
+  <text font-family="Arial, sans-serif" font-size="90" font-weight="bold" letter-spacing="20" fill="#9a9a9a">
+    <textPath href="#bottomArc" startOffset="50%" text-anchor="middle">TEXAS</textPath>
+  </text>
+
+  <!-- Side stars -->
+  <path transform="translate(128 630)" fill="#c9c9c9" d="M0,-45 L10.6,-14.6 L42.8,-13.9 L17.1,5.6 L26.5,36.4 L0,18 L-26.5,36.4 L-17.1,5.6 L-42.8,-13.9 L-10.6,-14.6 Z"/>
+  <path transform="translate(1142 630)" fill="#c9c9c9" d="M0,-45 L10.6,-14.6 L42.8,-13.9 L17.1,5.6 L26.5,36.4 L0,18 L-26.5,36.4 L-17.1,5.6 L-42.8,-13.9 L-10.6,-14.6 Z"/>
+
+  <!-- Texas outline -->
+  <path d="M468,287 L638,287 L638,415 L745,452 L830,465 L966,474 L975,590 L985,688 L978,732 L925,762 L858,812 L788,862 L792,982 L688,948 L660,875 L620,785 L563,725 L503,725 L458,778 L385,740 L360,668 L270,585 L468,585 Z"
+        fill="#1e1e1e" stroke="#c9c9c9" stroke-width="12" stroke-linejoin="round"/>
+</svg>
